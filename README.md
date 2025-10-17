@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Hi, I’m Prashant 👋 Aspiring Data Analyst skilled in Python, SQL & Excel. Passionate about data visualization, analysis, and problem-solving. Exploring analytics projects to gain insights, improve decision-making, and grow as a data professional.
+
 <!--
 **prashant300786/prashant300786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
